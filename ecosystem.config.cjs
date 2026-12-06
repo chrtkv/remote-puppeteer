@@ -1,5 +1,7 @@
-// pm2 config, the one `make start` uses. CommonJS (.cjs): package.json says "type": "module", and pm2 loads this file
-// with require(), where an ES module has no __dirname.
+/*
+ * pm2 config, the one `make start` uses. CommonJS (.cjs): package.json says "type": "module", and pm2 loads this file
+ * with require(), where an ES module has no __dirname.
+ */
 module.exports = {
   apps: [
     {

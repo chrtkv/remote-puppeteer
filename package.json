@@ -8,17 +8,17 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "dotenv": "^16.5.0",
-    "express": "^5.1.0",
-    "puppeteer": "^24.6.1",
-    "winston": "^3.17.0"
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "puppeteer": "^25.18.1",
+    "winston": "^3.19.0"
   },
   "devDependencies": {
     "@stylistic/eslint-plugin": "^5.10.0",
     "@types/express": "^5.0.6",
     "@types/node": "^24.19.2",
-    "eslint": "^9.24.0",
+    "eslint": "^9.39.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.71.2"
+    "typescript-eslint": "^8.73.0"
   }
 }
